@@ -1,12 +1,15 @@
 {
   "contract": {
-    "contract_id": "003e8fc51022e35e9d839afc878018c016b1e6e51f26ef115faf41c81c8b654066ca11122065260814c730501097a6bf27dde3442846e3c6f0a84d842704a00609999f8a70",
-    "created_at": "2025-10-23T09:00:34.782334Z",
-    "created_event_blob": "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",
+    "contract_id": "0062cbd060f42f3409b1c342d375fde46124b2ba86974c83a653f963eaa0f93327ca12122022bae15add6d3b4c4bb28da63178c61aced48aede146f9029e0aa1d42c792b7d",
+    "created_at": "2026-12-08T14:00:15.005938Z",
+    "created_event_blob": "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",
     "payload": {
       "configSchedule": {
         "futureValues": [],
         "initialValue": {
+          "amuletSwitchOverTimes": {
+            "cip-104/use-amended-calculation-after": "2026-12-08T15:00:00Z"
+          },
           "decentralizedSynchronizer": {
             "activeSynchronizer": "global-domain::1220b1431ef217342db44d516bb9befde802be7d8899637d290895fa58880f19accc",
             "fees": {
@@ -29,7 +32,10 @@
               ]
             }
           },
+          "developmentFundManagerBlacklist": null,
+          "externalPartyConfigStateTickDuration": null,
           "featuredAppActivityMarkerAmount": "1.0",
+          "governanceLockConfig": null,
           "issuanceCurve": {
             "futureValues": [
               {
@@ -40,7 +46,8 @@
                   "amuletToIssuePerYear": "20000000000.0",
                   "appRewardPercentage": "0.4",
                   "featuredAppRewardCap": "20000.0",
-                  "optValidatorFaucetCap": "570.0",
+                  "optDevelopmentFundPercentage": null,
+                  "optValidatorFaucetCap": "0.0",
                   "unfeaturedAppRewardCap": "0.6",
                   "validatorRewardCap": "0.2",
                   "validatorRewardPercentage": "0.12"
@@ -53,8 +60,9 @@
                 "_2": {
                   "amuletToIssuePerYear": "10000000000.0",
                   "appRewardPercentage": "0.62",
-                  "featuredAppRewardCap": "20000.0",
-                  "optValidatorFaucetCap": "570.0",
+                  "featuredAppRewardCap": "0.79",
+                  "optDevelopmentFundPercentage": null,
+                  "optValidatorFaucetCap": "0.0",
                   "unfeaturedAppRewardCap": "0.6",
                   "validatorRewardCap": "0.2",
                   "validatorRewardPercentage": "0.18"
@@ -67,8 +75,9 @@
                 "_2": {
                   "amuletToIssuePerYear": "5000000000.0",
                   "appRewardPercentage": "0.69",
-                  "featuredAppRewardCap": "20000.0",
-                  "optValidatorFaucetCap": "570.0",
+                  "featuredAppRewardCap": "0.79",
+                  "optDevelopmentFundPercentage": null,
+                  "optValidatorFaucetCap": "0.0",
                   "unfeaturedAppRewardCap": "0.6",
                   "validatorRewardCap": "0.2",
                   "validatorRewardPercentage": "0.21"
@@ -81,8 +90,9 @@
                 "_2": {
                   "amuletToIssuePerYear": "2500000000.0",
                   "appRewardPercentage": "0.75",
-                  "featuredAppRewardCap": "20000.0",
-                  "optValidatorFaucetCap": "570.0",
+                  "featuredAppRewardCap": "0.79",
+                  "optDevelopmentFundPercentage": null,
+                  "optValidatorFaucetCap": "0.0",
                   "unfeaturedAppRewardCap": "0.6",
                   "validatorRewardCap": "0.2",
                   "validatorRewardPercentage": "0.2"
@@ -93,19 +103,34 @@
               "amuletToIssuePerYear": "40000000000.0",
               "appRewardPercentage": "0.15",
               "featuredAppRewardCap": "20000.0",
+              "optDevelopmentFundPercentage": null,
               "optValidatorFaucetCap": "570.0",
               "unfeaturedAppRewardCap": "0.6",
               "validatorRewardCap": "0.2",
               "validatorRewardPercentage": "0.05"
             }
           },
+          "minDevelopmentFundMintingDelay": null,
+          "optDevelopmentFundManager": "DevelopmentFundManager::1220962998062e172c888d9baaa8afe8d332e98a8d52c4aca12af37ea8203a87c674",
           "packageConfig": {
-            "amulet": "0.1.14",
-            "amuletNameService": "0.1.14",
-            "dsoGovernance": "0.1.19",
-            "validatorLifecycle": "0.1.5",
-            "wallet": "0.1.14",
-            "walletPayments": "0.1.14"
+            "amulet": "0.1.25",
+            "amuletNameService": "0.1.26",
+            "dsoGovernance": "0.1.31",
+            "validatorLifecycle": "0.1.10",
+            "wallet": "0.1.26",
+            "walletPayments": "0.1.25"
+          },
+          "rewardConfig": {
+            "appRewardCouponThreshold": "0.5",
+            "batchSize": "100",
+            "dryRunVersion": "RewardVersion_TrafficBasedAppRewards",
+            "dsoAppActivityWeight": null,
+            "extraFeaturedAssetActivityWeight": null,
+            "maxExtraFeaturedAssetActivityWeightPerAsset": null,
+            "mintingVersion": "RewardVersion_FeaturedAppMarkers",
+            "rewardCouponTimeToLive": {
+              "microseconds": "129600000000"
+            }
           },
           "tickDuration": {
             "microseconds": "600000000"
@@ -124,31 +149,21 @@
             "maxNumInputs": "100",
             "maxNumLockHolders": "50",
             "maxNumOutputs": "100",
+            "tokenStandardMaxTTL": null,
             "transferFee": {
               "initialRate": "0.0",
-              "steps": [
-                {
-                  "_1": "100.0",
-                  "_2": "0.0"
-                },
-                {
-                  "_1": "1000.0",
-                  "_2": "0.0"
-                },
-                {
-                  "_1": "1000000.0",
-                  "_2": "0.0"
-                }
-              ]
+              "steps": []
             }
           },
+          "transferPreapprovalBaseDuration": null,
           "transferPreapprovalFee": null
         }
       },
+      "contractStateSchemaVersion": null,
       "dso": "DSO::1220b1431ef217342db44d516bb9befde802be7d8899637d290895fa58880f19accc",
       "isDevNet": false
     },
-    "template_id": "3ca1343ab26b453d38c8adb70dca5f1ead8440c42b59b68f070786955cbf9ec1:Splice.AmuletRules:AmuletRules"
+    "template_id": "c5203dee918350373a993328e345872113bd5f8c8f0f51967014d813e583ae66:Splice.AmuletRules:AmuletRules"
   },
   "domain_id": "global-domain::1220b1431ef217342db44d516bb9befde802be7d8899637d290895fa58880f19accc"
 }
